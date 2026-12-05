@@ -22,8 +22,11 @@ func _ready():
 	fx_player = AudioStreamPlayer.new()
 	fx_player.bus = "FX"
 	add_child(fx_player)
-
+	
 func _input(event: InputEvent) -> void:
+	if event is InputEventKey and event.keycode in [KEY_MEDIAPLAY, KEY_VOLUMEUP, KEY_VOLUMEDOWN, KEY_VOLUMEMUTE, KEY_MEDIASTOP, KEY_MEDIANEXT, KEY_MEDIAPREVIOUS]:
+		return
+
 	if event.is_action_pressed("pause") and not is_transitioning:
 		if get_tree().paused:
 			_resume_game()
