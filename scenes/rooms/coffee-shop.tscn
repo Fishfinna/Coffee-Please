@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://bstbi5s8lqisf" path="res://scenes/objects/door.tscn" id="10_6paru"]
 [ext_resource type="PackedScene" uid="uid://dyfkdg3rv3oox" path="res://scenes/objects/pickup.tscn" id="10_c7qof"]
 [ext_resource type="PackedScene" uid="uid://iak77di8xo8j" path="res://scenes/characters/staff.tscn" id="11_6paru"]
+[ext_resource type="PackedScene" uid="uid://d0kimncnegeqv" path="res://scenes/sandbox.tscn" id="12_i6l6i"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7fs5h"]
 load_path = "res://.godot/imported/floor.png-a1d18bbeb292a54eba7bb4438895a97d.ctex"
@@ -270,3 +271,6 @@ position = Vector2(205, -31)
 
 [node name="Staff" parent="environment" unique_id=1996096093 instance=ExtResource("11_6paru")]
 position = Vector2(-14, 133)
+
+[node name="sandbox" parent="." unique_id=1964223524 instance=ExtResource("12_i6l6i")]
+position = Vector2(328, 185)
