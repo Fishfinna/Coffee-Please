@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d0kimncnegeqv"]
+
+[ext_resource type="Script" uid="uid://uvqm4cuspvug" path="res://scripts/slider-game.gd" id="1_8r8d0"]
+[ext_resource type="Texture2D" uid="uid://cppi01hp2eh2f" path="res://assets/art/ui/slider.png" id="2_jtqae"]
+[ext_resource type="Texture2D" uid="uid://b0v7gf8oxc6i3" path="res://assets/art/ui/icons/up-arrow.png" id="3_guxmp"]
+[ext_resource type="AudioStream" uid="uid://cvql6sgvesl01" path="res://assets/audio/general/good.wav" id="4_pn4jy"]
+[ext_resource type="AudioStream" uid="uid://dytsj1nhg4rkd" path="res://assets/audio/general/bad.wav" id="5_hn1s6"]
+
+[node name="sider-game" type="Node2D" unique_id=1964223524]
+script = ExtResource("1_8r8d0")
+
+[node name="Slider" type="Sprite2D" parent="." unique_id=1687994373]
+position = Vector2(0, 13)
+texture = ExtResource("2_jtqae")
+
+[node name="UpArrow" type="Sprite2D" parent="." unique_id=261772545]
+texture = ExtResource("3_guxmp")
+flip_v = true
+
+[node name="Good" type="AudioStreamPlayer" parent="." unique_id=1041563004]
+stream = ExtResource("4_pn4jy")
+bus = &"FX"
+
+[node name="Bad" type="AudioStreamPlayer" parent="." unique_id=2027561345]
+stream = ExtResource("5_hn1s6")
+bus = &"FX"

@@ -36,6 +36,7 @@ DaytimeClock="*uid://64tvrmblk6fn"
 buttons="*uid://u824dfx45eh0"
 Inventory="*uid://67t04wwltqux"
 Rumble="*uid://gx7b7wp6due4"
+MinigameManager="*uid://csd8o0hxwitkp"
 
 [dialogic]
 
