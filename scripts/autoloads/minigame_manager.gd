@@ -9,7 +9,7 @@ const GAMES := {
 
 var is_playing := false
 
-func play(game_name: StringName, anchor: Node2D, offset := Vector2(0, -72)) -> Dictionary:
+func play(game_name: StringName, anchor: Node2D, offset := Vector2(0, -80)) -> Dictionary:
 	if is_playing or not GAMES.has(game_name):
 		return {"started": false}
 
