@@ -9,6 +9,8 @@ const GAMES := {
 
 var is_playing := false
 
+# TODO: if the day ends the minigame should also be closed (link it and destroy it with the shop)
+
 func play(game_name: StringName, anchor: Node2D, offset := Vector2(0, -80)) -> Dictionary:
 	if is_playing or not GAMES.has(game_name):
 		return {"started": false}

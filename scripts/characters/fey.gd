@@ -9,6 +9,9 @@ var last_y := 0
 @onready var camera := get_viewport().get_camera_2d()
 
 func get_input():
+	if Dialog.active or MinigameManager.is_playing:
+		return
+	
 	if Input.is_action_just_pressed("left"):
 		last_x = -1
 	elif Input.is_action_just_pressed("right"):
@@ -27,8 +30,6 @@ func get_input():
 
 	if Input.is_action_pressed("up") or Input.is_action_pressed("down"):
 		y = last_y
-	if Dialog.active:
-		return
 	velocity = Vector2(x, y).normalized() * speed
 
 func _physics_process(delta: float) -> void:
