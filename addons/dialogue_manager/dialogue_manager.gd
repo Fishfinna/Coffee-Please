@@ -1594,7 +1594,6 @@ func _resolve_thing_method(thing, method: String, args: Array):
 
 		return await thing.callv(method, args)
 
-	# If we get here then it's probably a C# method with a Task return type
 	if thing is Script:
 		thing = thing.new()
 	var dotnet_dialogue_manager = _get_dotnet_dialogue_manager()
@@ -1613,7 +1612,6 @@ func _resolve_thing_property(thing: Object, property: String) -> Variant:
 		return false
 
 	if thing.get_script() and thing.get_script().resource_path.ends_with(".cs"):
-		# If we get this far then the property might be a C# constant.
 		return _get_dotnet_dialogue_manager().ResolveThingConstant(thing, property)
 
 	return thing.get(property)
