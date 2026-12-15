@@ -113,11 +113,18 @@ func _process(_delta: float) -> void:
 	_was_awaiting_mutation = is_awaiting
 
 
-func _unhandled_input(_event: InputEvent) -> void:
+
+func _unhandled_input(event: InputEvent) -> void:
 	if will_block_other_input:
 		get_viewport().set_input_as_handled()
+	if event.is_action_pressed("close_dialogue"):
+		kill_active_dialogue()
 
-
+func kill_active_dialogue():
+		DialogueManager.dialogue_ended.emit(dialogue_resource)
+		queue_free()
+		return
+		
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_TRANSLATION_CHANGED and _locale != TranslationServer.get_locale() and is_instance_valid(dialogue_label):
 		_locale = TranslationServer.get_locale()
