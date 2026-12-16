@@ -101,7 +101,6 @@ func _ready() -> void:
 			assert(false, DMConstants.get_error_message(DMConstants.ERR_MISSING_RESOURCE_FOR_AUTOSTART))
 		start()
 
-
 func _process(_delta: float) -> void:
 	if not is_instance_valid(dialogue_label): return
 	var is_awaiting := dialogue_label._is_awaiting_mutation
@@ -111,8 +110,6 @@ func _process(_delta: float) -> void:
 		progress_timer.stop()
 		progress.hide()
 	_was_awaiting_mutation = is_awaiting
-
-
 
 func _unhandled_input(event: InputEvent) -> void:
 	if will_block_other_input:
