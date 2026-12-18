@@ -90,7 +90,6 @@ func _ready() -> void:
 func get_next_dialogue_line(resource: DialogueResource, key: String = "", extra_game_states: Array = [], mutation_behaviour: DMConstants.MutationBehaviour = DMConstants.MutationBehaviour.Wait) -> DialogueLine:
 	var line = await _get_next_dialogue_line(resource, key, extra_game_states, mutation_behaviour)
 	if line == null:
-		# End the conversation
 		dialogue_ended.emit(resource)
 	return line
 

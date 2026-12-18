@@ -40,6 +40,12 @@ func play(game_name: StringName, anchor: Node2D, offset := Vector2(0, -80)) -> D
 	minigame_finished.emit(game_name, result)
 	return result
 
+func kill():
+	is_playing = false
+	var result = {"cancelled": true}
+	minigame_finished.emit("", result)
+	return result
+	
 func _find_instance(node: Node, scene_path: String) -> Node:
 	if node.scene_file_path == scene_path:
 		return node

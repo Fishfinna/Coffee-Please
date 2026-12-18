@@ -37,14 +37,12 @@ var locals: Dictionary = {}
 
 var _locale: String = TranslationServer.get_locale()
 
-## The current line
 var dialogue_line: DialogueLine:
 	set(value):
 		if value:
 			dialogue_line = value
 			apply_dialogue_line()
 		else:
-			# The dialogue has finished so close the balloon
 			if owner == null:
 				queue_free()
 			else:
@@ -52,7 +50,6 @@ var dialogue_line: DialogueLine:
 	get:
 		return dialogue_line
 
-## A cooldown timer for delaying the balloon hide when encountering a mutation.
 var mutation_cooldown: Timer = Timer.new()
 
 ## The base balloon anchor

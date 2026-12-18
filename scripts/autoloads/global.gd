@@ -2,6 +2,7 @@ extends Node
 
 #region DevConfigs
 var debug_mode = true
+var game_speed = 0.1
 #endregion
 
 #region Money

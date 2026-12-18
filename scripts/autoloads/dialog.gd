@@ -1,4 +1,3 @@
-# DialogueHandler.gd
 extends Node
 
 const BALLOON = preload("res://dialog/balloon.tscn")
